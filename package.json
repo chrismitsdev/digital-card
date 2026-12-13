@@ -17,7 +17,7 @@
     "@biomejs/biome": "^2.6.10",
     "@icons-pack/react-simple-icons": "^13.16.0",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
