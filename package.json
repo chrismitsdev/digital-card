@@ -14,7 +14,7 @@
     "clean": "rimraf node_modules dist pnpm-lock.yaml"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@icons-pack/react-simple-icons": "^13.16.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
