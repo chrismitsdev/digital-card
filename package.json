@@ -24,7 +24,7 @@
     "clsx": "^2.1.1",
     "globals": "^17.15.1",
     "husky": "^9.1.7",
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.95.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "rimraf": "^6.1.6",
